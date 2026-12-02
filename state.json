@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "stateTakenAt": "2026-12-01T14:18:30.671Z",
-  "publicContentVersion": 269,
-  "publicContentDigest": "32f2ef94df2332bb1297a78c83d611b51e9c9bc69ca5ede115682e0dbf6f2f6b",
+  "stateTakenAt": "2026-12-02T20:06:20.480Z",
+  "publicContentVersion": 275,
+  "publicContentDigest": "c162cad6ce0968e0d252f670cabdcf2220d3d142a5fa2e46a4e25ed9bb903ad3",
   "identities": [
     {
       "stableId": "51ef84820b12549c057fd31599464c2bc962db5d5955e7e78ac2a2da188bc496",
@@ -63539,49 +63539,697 @@
       "firstSeenAt": "2026-12-01T14:18:30.671Z",
       "wdFingerprint": "",
       "wdMissing": true
+    },
+    {
+      "stableId": "03e2d9b9e7d1fa6816e65acb5db3faad7df934e25bbc7d20776ab0f84f0bd067",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "7eef58e2972e92c766bc3e5c6ce31d81484e43e378cd0fafc9e7fe339ebdcc8c",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3f8f67039e19817a58525c1022bab973a35039fddfa1d557e89b0f82ef9d1391",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741730.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "a1386ea59d4087ae50ecd0a1fdae2c26767fc3447278d87019bcc607ab9a3bcf",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741729.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "563627b159eef2ac65424d6fe7013154a853bd935a0187eb8578f929a56f2490",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741726.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9ed4210d124649d3688450758820f7261c5c04a38328b15dcc162e6f647706c4",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741721.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "829f5cd51f93e0573bfbb363dd684f729de15200c1992babc7170a3c4c0e5581",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741725.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d3a6823e2a29f85c7d757cdd061a637eeda75f143aa215a129d80aec3326a5b6",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741719.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "0141e9df1175de0e9b557aa8ff0838b86c555f834e27e7ecb6820cbaec61ac50",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741717.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "1074f7b633ff3ba66a6189c11cd5932b44b4b132302952ff1e9dece374aa0045",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741716.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "5391721a53bfb9bdcb20e12d6e2913ed25bd54402481e0c996c225a51de6c264",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741710.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "dc2cfef80da5d4d12e7b1d0664a8c80a8fe598ac63c68eb53f54465d84f8b4e8",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741718.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c1f689a045105b903e712d80d5ea3577831a3019306d01375ddecc986f996679",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741700.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d2770b1211d52e37f8cedf693eff3fafac50f4edcb882c93cdae82974a30491b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741698.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "bdbcde6966ff8a42a5076f1c6b96c7c5a08d0868b32d3ff3e59e40a1e308eb4a",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741689.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c9a4fe6b76e2582811405a3faa284567061bba78fd72b4644548c03207955732",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741688.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9cfd77c5fa0942e18aef7ffbe62595f6d29258033660f93ac99f489b1686c9ef",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741696.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "089225988e8a350c943cf7ffcc73da322ab6c008d0a612d8da25ef4a8ed7f83a",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741694.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "eb8c3d008909cda89b995298e403de190a7a2d77dc18f2c118f924a2bd3726a1",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741692.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "26c302997a7e29146b01c87071dee96a686ad764cf88f49157e9da92f05fb0eb",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741682.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "472719a72101b3181bcf9a77cdb15305475664168d39798da1cd5cecdbc5c8ae",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741666.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d2ecb29765b7088cf5c0b56e024e8e4d38bde3cf87026de9cd039fd4706abeae",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741653.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "ce3151fc9ed3b809829a7c969f1b7f05291bdc4ab9e2b43e190c226ae91fa3e4",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741649.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "80410368ff65a17b26f3a84582e94c04b192075d056b828fb9d1fd5950462406",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741630.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c259ebe06973f80130248e70417bc97f52c0ee7f80f4a1651f9515fc6dd2daf9",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741627.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "6bed6384462036b2d93a6d79482893c63774a01426292056a4acc7ca8308327d",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741632.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "8f3673b71d93d799e5e18931c3c759a084accc53257ee9b2efe0a65272861881",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741625.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "40e745e4f3f93242c1ae8fbbbfd90e9e778edbcba2cdeb5495251406d8ca7655",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741617.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "e094df3c734bc2127558770aa29db67e8432e8e74044d4d80dac839b839ceb7b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741605.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "132a6512a94471fd8fb2356e5100f17f67c805a2ebb255cf10070978896f9700",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-02/10741602.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.551Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "0f2c7258a62ab140d495811e002ec2f3bb0b4e3fe472822301fc96355f479e2d",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "be2e40f9628b52d42193aadcf078579bdb8e50186edde85c7d4b4c3d196c9230",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "2e307357790be6cf0d58057ab74eb28ee4f83e2c4b2cbf86b677fbdc4de87466",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741713.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "17ff4fb838c05cf35af96772f92af9dad47af12a84813cb3bd6c46f3aeaf23c7",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741695.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d7c3a036c2737d0364fd10b8816db53efb70727f4a2c327ced3502868e5a83be",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741670.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f4cbf1679143bf12b3194aa614f323de3174fa4abd59f587b8eb4aab5360976e",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741669.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3443695a84fbeb778b5c5174520d934a3e9d0b61f41a21316c851e1dec856513",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741668.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "6de71e1a5bcf954ffcff034c75e5ff5b4cac136e3a7ad26a23f07e339dbe8e19",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741667.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "e870e1a0d05d7c5eba92c50ecd4b7efa6b73e9fd8b4419b4a1299916349ce674",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741580.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c5cbb1b93fdf5db4b1bb05a7e20443e8ce5b6dfc5ed45d5017a23efdc2062650",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741600.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "0597386a22d7e05c82c49fb33a0bfe1b3a27654e46382ab9c4a957c62ea23eea",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741597.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "0530066c0bd8572516b1a537e50dd410524475c7195c2d9805491f805f2d3811",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741467.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "318d2743a8bd20d8f26bdc30eb84abbb1e2de9d323c986f20ba10de2bbf5f912",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741448.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c1e479ac0acf8b7a3065bf806b8658cb315c51075e840cd2ec526818b4e2c14f",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741530.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "eea506ca1c8826e717e0bafbad7ec20ff137ae349ab913c17f91b1c9aeda96b1",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741480.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "70a90fbd17bfbe21009c906c6701c9b350d56aaf37d2e28e34076d31f7f93a65",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741456.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "4d1775d21c6c4f92557c6997fe61c75aaa4a6e9087d0697aec6e733fb33a94e8",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741440.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "cdf9b134c18aaba2b099f65726d992c6a187dd9946e30a326f43a9e1a5afbf1f",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741406.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "6ca5ae5bd03c4c17b362d5c33c8ebec963e567bd634f188e3a5bf04f8fad9f14",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741364.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "802be32044f48243c463020e961d0c578f687c99b38c576c867e839eb92d4481",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741394.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "33ba4998c0ca6b75880c614411cda7b9d9139668c7e8621f61a36f0189b3ab3a",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741379.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f94166d5dd073db1995470c7241ec4935b2f6d0660bc37782d9f9eb171748750",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741328.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3a4cd9af736f7d6313783a04450d48ba346936f5c46d483328520d7d26140d84",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741348.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "6a6898857aef6e68d2e106fcdf3c1ae0a08c0b67983bd010dbff28e6c871bc38",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741342.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "7a308d318147e23f94ebfca0cef04a4eeffc0fe0fb1781b5e515af09c3dedea5",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741335.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "cf9ce90d486fa184f49fc7a2b5971eef27940e514514d84743bd7823065e6f92",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741332.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "7f3d6aaef9f6a5a6cc6f49b061641886eea33a60704ee6a50f79659842627047",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741311.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9deda70ebd09c93d98c6a483abeae874e7084c894a5bf88cf63234848bb5ecb8",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741283.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d878958ebcd51b8a6bdfab34acbc631a058198cb047a3f81e4e7e40169a421d8",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741279.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "ba3993e120048172e850de41f052b5b959f2abadcdfc7c54d005f104e297bcc3",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-02/10741268.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.668Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "7623ac3bfcd1aaef2514393d8ce429425a08fd489d79b1e0f0c065506ce6f613",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/dxw/2026/12-02/10741582.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.951Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "5c5051842de6f0ffd6ad448283052fa8d286f61b708e2dd2539514dd5f6ff495",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/dxw/2026/12-02/10741330.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.951Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c2b599cf928367e1a033894a08311d3a02801fbd9d2ff9f857f12fe2a8556811",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/dxw/2026/12-02/10741249.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.951Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "a2f125d6893e7e1bae8e3d130566afa2699e357f00aca4cf678d60c2f32b31e9",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/dxw/2026/12-01/10740980.shtml",
+      "firstSeenAt": "2026-12-02T20:06:07.951Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "2712db53a9a93e599501042ac9006925a01ba8d7fdc4718453ed1d1b19e262df",
+      "sourceId": "geekpark",
+      "guid": "url:http://www.geekpark.net/news/374815",
+      "firstSeenAt": "2026-12-02T20:06:19.254Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3e27d70d59f12a5975578370c563d36f8002952abd11e42c87748d0658fb055e",
+      "sourceId": "geekpark",
+      "guid": "url:http://www.geekpark.net/news/374784",
+      "firstSeenAt": "2026-12-02T20:06:19.254Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d3be87e5bf49417b9b301444531f47f454074318a02d33a300660f024411f29d",
+      "sourceId": "geekpark",
+      "guid": "url:http://www.geekpark.net/news/374758",
+      "firstSeenAt": "2026-12-02T20:06:19.254Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f058f340dd76f319202daf1f494fa1bb4f90fe14731476f968bd3378fc151b7f",
+      "sourceId": "geekpark",
+      "guid": "url:http://www.geekpark.net/news/374753",
+      "firstSeenAt": "2026-12-02T20:06:19.254Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "dda5c315dd3382e822be6e0663572623e8f0fdddf12fdf3df1446b94936d63bb",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86058",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "83c5aed45b7509697b24203c243b5ae4376b042d61f8564977d6371b8cbc1060",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86057",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "87c5db95a6197d0d949d12b3e06b3fcde81d4e4c396768b4a6974e45af396ec7",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86056",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "64a62ee8659bff8c17cf2c89cefd11d26c3338c77693cec8cb6f169fba1c4e03",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86055",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "cc7848be010f10249a8384ea78fba82d5c72a3a5a688d082b94807d1ebac15f8",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86054",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "797c823afbb3aac64111d5494aba3989ac93a634301ea7b551cf94b534e9a2a3",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86053",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f986f474f5576b84375efb0ab67285782575b6f3588a24afa572456420e2a8ef",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86052",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "4ac03bad3544362b9cdd897bd5fa2101ff93c75f28e0bbfc296ea84be6dbec0c",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86051",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "b9771aa257f0db0fba63cc693bd6b65af335de53cf6157ddce32f578f7a74dde",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86048",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3e352d2c73125708b4f29a640ec63d6285fda14dc796a270e1ef54935430918f",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86047",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "7e7c4c6cc76ab373122f72e7ac629e5b65f81efca86203dddc5888fbb2e8da8b",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86046",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "b5123457713dce9b6047be92bc77ff6f830a6860886ad9cc207996a6c0be025b",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86045",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "8a04290f2a1fbe72bcb57dbbe0991d2dea83281320e7608cae58e26a1c431c57",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86044",
+      "firstSeenAt": "2026-12-02T20:06:20.480Z",
+      "wdFingerprint": "",
+      "wdMissing": true
     }
   ],
   "quarantined": [],
   "sources": [
     {
       "sourceId": "baidu-aishort",
-      "lastAttemptedAt": "2026-12-01T14:18:14.640Z",
-      "lastSucceededAt": "2026-12-01T14:18:15.045Z",
+      "lastAttemptedAt": "2026-12-02T20:06:06.066Z",
+      "lastSucceededAt": "2026-12-02T20:06:06.391Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-dxw",
-      "lastAttemptedAt": "2026-12-01T14:18:15.926Z",
-      "lastSucceededAt": "2026-12-01T14:18:16.165Z",
+      "lastAttemptedAt": "2026-12-02T20:06:07.731Z",
+      "lastSucceededAt": "2026-12-02T20:06:07.951Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-society",
-      "lastAttemptedAt": "2026-12-01T14:18:15.124Z",
-      "lastSucceededAt": "2026-12-01T14:18:15.753Z",
+      "lastAttemptedAt": "2026-12-02T20:06:06.453Z",
+      "lastSucceededAt": "2026-12-02T20:06:07.551Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-world",
-      "lastAttemptedAt": "2026-12-01T14:18:15.809Z",
-      "lastSucceededAt": "2026-12-01T14:18:15.863Z",
+      "lastAttemptedAt": "2026-12-02T20:06:07.602Z",
+      "lastSucceededAt": "2026-12-02T20:06:07.668Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "geekpark",
-      "lastAttemptedAt": "2026-12-01T14:18:16.223Z",
-      "lastSucceededAt": "2026-12-01T14:18:29.235Z",
+      "lastAttemptedAt": "2026-12-02T20:06:08.004Z",
+      "lastSucceededAt": "2026-12-02T20:06:19.254Z",
       "lastFailureAt": "2026-11-25T07:00:08.436Z",
       "lastFailureReason": "获取失败：读取响应体超时（30000ms 内未完成）"
     },
     {
       "sourceId": "solidot",
-      "lastAttemptedAt": "2026-12-01T14:18:29.303Z",
-      "lastSucceededAt": "2026-12-01T14:18:30.671Z",
+      "lastAttemptedAt": "2026-12-02T20:06:19.315Z",
+      "lastSucceededAt": "2026-12-02T20:06:20.480Z",
       "lastFailureAt": "2026-10-22T03:21:55.999Z",
       "lastFailureReason": "获取失败：网络错误（fetch failed）"
     }
