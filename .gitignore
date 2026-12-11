@@ -16,3 +16,4 @@ audit/
 !.env.example
 Thumbs.db
 .DS_Store
+.agents/memories/
