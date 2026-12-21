@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "stateTakenAt": "2026-12-20T03:40:48.015Z",
-  "publicContentVersion": 371,
-  "publicContentDigest": "b6bb342efed0a7e4bac51df956934f301f7c92d92d1f99870d3cd05b68caa60a",
+  "stateTakenAt": "2026-12-21T03:58:31.650Z",
+  "publicContentVersion": 376,
+  "publicContentDigest": "8e02ed705a8ca0c648193046617956cc7a38d74f6bdfb8d439a9720279edf604",
   "identities": [
     {
       "stableId": "51ef84820b12549c057fd31599464c2bc962db5d5955e7e78ac2a2da188bc496",
@@ -85683,49 +85683,1689 @@
       "firstSeenAt": "2026-12-20T03:40:48.015Z",
       "wdFingerprint": "",
       "wdMissing": true
+    },
+    {
+      "stableId": "ab7b41406273e91d533df4dc4310536b09e9f7f97d1fe0946c61faf6f9f8b821",
+      "sourceId": "baidu-aishort",
+      "guid": "2317869",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "马斯克再点赞：我对中国怀有极大敬意",
+      "wdMissing": false
+    },
+    {
+      "stableId": "97921fc17099f921895b3afa3c7c2782f1dd9e0c79057377dc82b017daccff68",
+      "sourceId": "baidu-aishort",
+      "guid": "2317868",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "美星舰第16次试飞被叫停",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a75b80660a1fdc4d8fb0a5ea5cf047d7cdf5375c36cc9512e107c328712a88ee",
+      "sourceId": "baidu-aishort",
+      "guid": "2317867",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "谁在分走网约车司机的钱",
+      "wdMissing": false
+    },
+    {
+      "stableId": "ef20dce6db672a4d92809fa41c9cd45d5ff581942557771685d8dd163bb5f1f2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317866",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "为什么说美国必然“弃台”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "088346f00445863917b15132df26db176c33332099bdfe289ca7fb684be2fac7",
+      "sourceId": "baidu-aishort",
+      "guid": "2317865",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "租房被鸟吵醒 起诉中介要赔偿",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a215cfa2f99f6f25d38aac12df4cf22208dea8131f2e07b74bb338323ad278ab",
+      "sourceId": "baidu-aishort",
+      "guid": "2317864",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "央视曝光跨省倒卖套取惠农补贴",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1383419dbdd94d52fa9e01ecbffceb3f98205166a448463938f00986dc3e88f6",
+      "sourceId": "baidu-aishort",
+      "guid": "2317863",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "婴儿心脏手术被做肺组织剥离后病逝",
+      "wdMissing": false
+    },
+    {
+      "stableId": "995be15bb659fcd7b64f5e175ade5f84ad25b36e634a5f033273e65cb8b89fba",
+      "sourceId": "baidu-aishort",
+      "guid": "2317862",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "智利总统给深圳水果店回礼了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "db15feb2c2f7482b7dbdfe039646c43d45448ad7309f33e39b27dbc5d06f7dc5",
+      "sourceId": "baidu-aishort",
+      "guid": "2317861",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "筹款10万元 患者只能拿到1.5万",
+      "wdMissing": false
+    },
+    {
+      "stableId": "944fb0b947d7dc72bbab9cf7d3175bf06380055cb2cdf46f581a1bf5d22b0da2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317860",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "欧美日韩富豪的儿女都跑去卷AI赛道",
+      "wdMissing": false
+    },
+    {
+      "stableId": "511156a8abd24a76193d490803462fe01a2227f772adc3f4eb797557feae4de4",
+      "sourceId": "baidu-aishort",
+      "guid": "2317859",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "斯诺克“75三杰”33年纪录遭终结",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1a41e9265022ff81d8b191d7d9f847e276c961ac1b57983506945c47eeb34a8c",
+      "sourceId": "baidu-aishort",
+      "guid": "2317858",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "上海交管部门回应出租车新规后打车难",
+      "wdMissing": false
+    },
+    {
+      "stableId": "040db49d139088e2843813d73328b06445a991685e3d08ca47fc84013aface98",
+      "sourceId": "baidu-aishort",
+      "guid": "2317857",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "全球爆单！“脆皮捏捏乐”火到国外",
+      "wdMissing": false
+    },
+    {
+      "stableId": "45886f72ab52fa21557df8263a262732dbe49aad1ad1ec9152dc2c8d87c85e2a",
+      "sourceId": "baidu-aishort",
+      "guid": "2317851",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "央视曝光后 江苏昆山通报：立案调查",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0c137edcfe7b1aea77515a908a5b5e498db15ec24833b087077bea6961b7a9a7",
+      "sourceId": "baidu-aishort",
+      "guid": "2317846",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“码农最后的归宿也在加速坍塌”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "ff6e4b23e72821f97d70de2c82875ceb52ae2335f93a2eafe50814ed002bd5ac",
+      "sourceId": "baidu-aishort",
+      "guid": "2317845",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "吴宜泽夺得苏格兰公开赛冠军",
+      "wdMissing": false
+    },
+    {
+      "stableId": "20c2422afeaf0ab999e84ace9ca3bdff84873bd7d3dc975d43f34baa5877b410",
+      "sourceId": "baidu-aishort",
+      "guid": "2317844",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "爬山偶遇发小墓地被质疑 当事人回应",
+      "wdMissing": false
+    },
+    {
+      "stableId": "884286257187434eed3d24e5efc0c0aa0a6cfa31727d4929a7063879a43f8bcd",
+      "sourceId": "baidu-aishort",
+      "guid": "2317843",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "韩国人爱上了20块的红薯干",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0bfcd3ca335132ba3bba877bc838fb0f4480d0ab4b80bb639ace02ce795c6824",
+      "sourceId": "baidu-aishort",
+      "guid": "2317842",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "黄景瑜问沈腾李宛妲是胡先煦女友吗",
+      "wdMissing": false
+    },
+    {
+      "stableId": "4e9b55e7cd071370a3767ddb5bf4ed0616c0c844de53d63bdf13095a3921efee",
+      "sourceId": "baidu-aishort",
+      "guid": "2317841",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+      "wdMissing": false
+    },
+    {
+      "stableId": "06b46b6335a8f333a6fbcacd56cf26e100ea1f3167e52af1e3d122857db46346",
+      "sourceId": "baidu-aishort",
+      "guid": "2317840",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "陈奕迅曾联系王菲想重录《因为爱情》",
+      "wdMissing": false
+    },
+    {
+      "stableId": "815c75e8034d90ab24275487de54dcd1471cf40ade6ee2de7825f3c60a05d9c5",
+      "sourceId": "baidu-aishort",
+      "guid": "2317839",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "以总理警告内塔尼亚胡",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0e3f6b4af11b6c24e50e77c8b61814e869ff3c66ebb7fff82aa74d6f88d93911",
+      "sourceId": "baidu-aishort",
+      "guid": "2317838",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "吴宜泽：2027年要拿10个冠军",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6de4d336c05f1701c6f49c8392167326183fbf86a0aba377a0e0d3c7508c81f4",
+      "sourceId": "baidu-aishort",
+      "guid": "2317837",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "曝米切尔与哈登关系紧张",
+      "wdMissing": false
+    },
+    {
+      "stableId": "49d13cace6cabf1aeb87b463894f940b8335e620a3579c5dcf079ed0e979e3ff",
+      "sourceId": "baidu-aishort",
+      "guid": "2317836",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "别把路边车位当“印钞机”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "3955c65ab7e773c09faf09f27fdb4f3bbcd9f55bb6bfcb55ccf7042e9307f5f6",
+      "sourceId": "baidu-aishort",
+      "guid": "2317835",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "广东交警：非必要尽量不要驾车北上",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6190d31cd3d2a4cb436d93eda2fa6870f05da0d21995a430c98b5158173375c4",
+      "sourceId": "baidu-aishort",
+      "guid": "2317834",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "钟丽缇回应-8℃暴雪天穿抹胸走红毯",
+      "wdMissing": false
+    },
+    {
+      "stableId": "5f3e600a0efed8e5d363e7ff8463285a32425889dfb206b8935a6a05588ab229",
+      "sourceId": "baidu-aishort",
+      "guid": "2317824",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "江淮汽车开盘跌超7%",
+      "wdMissing": false
+    },
+    {
+      "stableId": "4c506f3e34c217d6f4cd865d0d175f20c4c51f393e4bc2f2392ac3697d1fadf3",
+      "sourceId": "baidu-aishort",
+      "guid": "2317823",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "人民日报谈濒死猪肉事件",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a29edfca5a63a9a5f60b505d3cb52935c55de0a913398344f869f5759c7db2cb",
+      "sourceId": "baidu-aishort",
+      "guid": "2317822",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "谁制造了上交大“本质哥”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "bcc94d1b299b7ad1b20a00b79407936cc120d5f005f7ee3796405d21a55ba5ed",
+      "sourceId": "baidu-aishort",
+      "guid": "2317821",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "直接或推动返还群众财物3132.1亿元",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a3aa208a043f7e5e866a8a80cb242ee719286c183abb7c88d49324378d279378",
+      "sourceId": "baidu-aishort",
+      "guid": "2317820",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "沈腾黄景瑜知道自己闯祸了吗",
+      "wdMissing": false
+    },
+    {
+      "stableId": "05f206c4ed8c9d05f24b3f8fea7670b78bda0ac73a062aeed1978c116eb0b412",
+      "sourceId": "baidu-aishort",
+      "guid": "2317819",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "上海出租车新规",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f1b29ceebc23cfb2a7a67c4bb13f419ebb1f9fb450681cccba179d2d4104bd77",
+      "sourceId": "baidu-aishort",
+      "guid": "2317818",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "商场里的新能源车快只剩华为和小米了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "d0106ed5b20b2a22e564281f17812572ef1bb47d51100d472af84d083b9d4ede",
+      "sourceId": "baidu-aishort",
+      "guid": "2317817",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“大睡理论”火到国外",
+      "wdMissing": false
+    },
+    {
+      "stableId": "fab9ee70a5848692ad069572fd9e9cc9f22b06d7994b0059332897df374e34f1",
+      "sourceId": "baidu-aishort",
+      "guid": "2317816",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "上海出租车司机称流水翻倍",
+      "wdMissing": false
+    },
+    {
+      "stableId": "680ae288ddd75b17a5dff2ccbee7e52fab4dca9d9812643e0f0caf4d61fef881",
+      "sourceId": "baidu-aishort",
+      "guid": "2317815",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "中国不打第一枪也绝不让日本打第二枪",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a6519e9ccdd16b91e5bd3db3b39d91e125d2000124b15c796146259273ecd407",
+      "sourceId": "baidu-aishort",
+      "guid": "2317814",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "上海清退几万辆网约车？官方回应",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f6e465773f37d801b40d5095cb425ca1090717a816c31c3c2883987fd1cbd641",
+      "sourceId": "baidu-aishort",
+      "guid": "2317813",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“80后死亡人数”刷屏 背后谁是推手",
+      "wdMissing": false
+    },
+    {
+      "stableId": "bc1b38b4b2bb0afcb6c62c1de00677a7dc63affcf066edee698d23deed63d7cf",
+      "sourceId": "baidu-aishort",
+      "guid": "2317654",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "官兵撤离灾区 村民们赶到路边送别",
+      "wdMissing": false
+    },
+    {
+      "stableId": "145664774a96090acd71f16936d43b294252c3425af37b8b0f77b4fc5028dea8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317653",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "彭昱畅发宣传单提醒扫码预约",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0c7534edba7c1c6d7923eca40f85efd30903db7680bde1b306e1b37b4a1f15dc",
+      "sourceId": "baidu-aishort",
+      "guid": "2317652",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "U18男足：重庆0-1负广东",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6ae496218970b9a146d6eb23c81f2a0b8811116f42fcd6c6a92229e043a6ef0e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317506",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "美众议员大声疾呼：别再给乌克兰送钱",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b38edf39e5a6561281f3fd7710f2d78c4c379a90a5b147a6be3ec1bb88f6b297",
+      "sourceId": "baidu-aishort",
+      "guid": "2317505",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "AG选手领域被禁赛一个月",
+      "wdMissing": false
+    },
+    {
+      "stableId": "5911037e573f00f4637812a5b227352d572b6e3d27a62e4cd5a42419da8621f9",
+      "sourceId": "baidu-aishort",
+      "guid": "2317504",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "日本据称将在冲绳新建雷达基地",
+      "wdMissing": false
+    },
+    {
+      "stableId": "04540006a7784147af2d47b6c7bdf94d06ac26da67ef29efd69d6a69c5a84f05",
+      "sourceId": "baidu-aishort",
+      "guid": "2317503",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "AI生成“体育生男友”网恋诈骗3万元",
+      "wdMissing": false
+    },
+    {
+      "stableId": "3c1b49c4ace21bfec225d6e7787bf97a29e2371d0269c54f80100dad3730c73b",
+      "sourceId": "baidu-aishort",
+      "guid": "2317502",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "林允回应摔倒",
+      "wdMissing": false
+    },
+    {
+      "stableId": "555f7119f829de56b506ebed35d250aef12af00dda43b2a82855d649d500a6ea",
+      "sourceId": "baidu-aishort",
+      "guid": "2317501",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "星光大赏获奖名单",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1e3225f632e91b31ac6849d847df701b84ce365f3f969a0edc82becee8cff29e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317500",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "吉林一号给澳门拍太空写真",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b69257f3537d1d326c5fc900bf17a6898873ee7f9d7daf13576da50fc47f9fd2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317499",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "员工组团盗卖飞机零部件 印航空报案",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c81ec2be4a2ecb9ceec7f59acb412b10bf1fa23b43d2703bf89fd248dd4682f4",
+      "sourceId": "baidu-aishort",
+      "guid": "2317498",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "研考笔试结束 考生满面阳光",
+      "wdMissing": false
+    },
+    {
+      "stableId": "79939626616fa26ffb169020956c72b36e23223342c0bae04a5bf27f72394631",
+      "sourceId": "baidu-aishort",
+      "guid": "2317497",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "55岁沈阳保洁大叔关掉打赏不带货",
+      "wdMissing": false
+    },
+    {
+      "stableId": "abeeadd02932bac9c6d427665e41b9154e5333020ae47c5f84cc8f0dc48ebe02",
+      "sourceId": "baidu-aishort",
+      "guid": "2317496",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "离开会宁灾区解放军给孩子留下一行字",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a921913ce565c6f7045f999eb369eb9124bbe57a06495161c279b1b7b2f3f989",
+      "sourceId": "baidu-aishort",
+      "guid": "2317495",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "当AI不再稀缺 什么才是最值钱的资源",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8763eaa9b6de668156886179e87fe049f0a31a6d8487a5d908c7a84d63ea6da2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317494",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "G6666列车限时返场",
+      "wdMissing": false
+    },
+    {
+      "stableId": "4a072bda1ddff1b1201c7d3666224dcc0bd9b5a5f630688453ec5b68f5cae749",
+      "sourceId": "baidu-aishort",
+      "guid": "2317489",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "浙江男一队乒乓全锦赛冠军",
+      "wdMissing": false
+    },
+    {
+      "stableId": "86b24b1a4ce708c21912e68f97169b7e24beba25cfa3f3054c031d2366dc384c",
+      "sourceId": "baidu-aishort",
+      "guid": "2317483",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "周深听颁奖词害羞到捂脑壳",
+      "wdMissing": false
+    },
+    {
+      "stableId": "aef47674ba1b861f1787b06c4afae4f37f6070bc3507619334ead54b445f2b51",
+      "sourceId": "baidu-aishort",
+      "guid": "2317482",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "乌方证实袭击克里米亚大桥",
+      "wdMissing": false
+    },
+    {
+      "stableId": "631eab686f95ef33e3904859eed7f2b2ec4760209ecb33f3819b31936609ad41",
+      "sourceId": "baidu-aishort",
+      "guid": "2317471",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "3万亿量化的“敦刻尔克”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "60565b81c2278153a7b4c418e20498a90d69e3dd9304a102b1fdad743af27b99",
+      "sourceId": "baidu-aishort",
+      "guid": "2317466",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "周深大梦归现场好感人",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6bbd7a8b78d8f2ebd2dcc8fa3564903af97398268d9a4da4feee7ca3a89db490",
+      "sourceId": "baidu-aishort",
+      "guid": "2317465",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "小孩哥雪中灵动起舞",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8c90420c9fb347c5f0cc4c1b52cb52a0fc770e66cafca5650b546fa62c04dc58",
+      "sourceId": "baidu-aishort",
+      "guid": "2317464",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "佘诗曼母亲去世",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f66a7b200174c84deb4d7ef8af7a7afa029100cb16366da494dad793046ef411",
+      "sourceId": "baidu-aishort",
+      "guid": "2317463",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "蔡磊不希望儿子被救父使命绑架",
+      "wdMissing": false
+    },
+    {
+      "stableId": "aab719731aa028e352c28feb4422fb3df5d70046602f38e2e7d34177075e5349",
+      "sourceId": "baidu-aishort",
+      "guid": "2317462",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "樊振东年度收官战3比0横扫贝尔佐萨",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a37d81e7977914eea0f8c7452db8802927c17aa2d3de3247e2ee8443249964bf",
+      "sourceId": "baidu-aishort",
+      "guid": "2317461",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "黑龙江提级调查宰销濒死病猪问题",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f065d6d209eac19c1eb71c3e2dd695624cafe98db4dec8cc04de61f7ed4529e2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317460",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "爸爸回应网红自闭症儿子被指早好了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e5e02f0a7fe029e42aea257be566a67bae505ca0864c1ec3a366cb4bc92fc7af",
+      "sourceId": "baidu-aishort",
+      "guid": "2317459",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "沈腾颁奖黄景瑜憋笑失败",
+      "wdMissing": false
+    },
+    {
+      "stableId": "d6bca6339abb2052b3ed1a0b15d86b5f25ddbb7822efda1fa563e0f5cf957d4f",
+      "sourceId": "baidu-aishort",
+      "guid": "2317458",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "女子买苹果18pm被强卖配件当场摔新机",
+      "wdMissing": false
+    },
+    {
+      "stableId": "7a78d7a7d47ce3ed6b7ccd1add1e0505158db38df0885aa8fe3b485f24a3bda2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317457",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "喜鹊在颐和园昆明湖冰面行走一直打滑",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f8991e9ad3984bfb7182c9d2aba909778eb0f6dbd5895e4607a1201a702b7012",
+      "sourceId": "baidu-aishort",
+      "guid": "2317456",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "租客做饭遇燃气爆炸离世 法院判了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1053d879307e99caaa0540530d78ea46e98d674f45289e0b198955de55f3cceb",
+      "sourceId": "baidu-aishort",
+      "guid": "2317455",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "孙俪自嘲将来是全家最矮的人",
+      "wdMissing": false
+    },
+    {
+      "stableId": "2da517a8c62a34f47e556477c55804a22979afa8e02ed02f10a5811e52db4344",
+      "sourceId": "baidu-aishort",
+      "guid": "2317454",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "浴帽式保鲜膜增塑剂超标不能用？不实",
+      "wdMissing": false
+    },
+    {
+      "stableId": "cbc0b37b3863b7d958ee8de79d9276d600b4b8968eb41ff11f3e441987fb6b4b",
+      "sourceId": "baidu-aishort",
+      "guid": "2317453",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "李楠称几万美金可以重写鸿蒙后改口",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a1ea7a1f656afce2bb0710f8ebf675576d9453da909915b7ecc6355d0c5dc4aa",
+      "sourceId": "baidu-aishort",
+      "guid": "2317452",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "老人2.8万丧葬费被10岁孙女充进游戏",
+      "wdMissing": false
+    },
+    {
+      "stableId": "52e4de848ac9cd34cd5d247ab908fbcc5b1aec1e3e8e219a0fed5fa7225051e9",
+      "sourceId": "baidu-aishort",
+      "guid": "2317451",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "林允上台领奖摔倒",
+      "wdMissing": false
+    },
+    {
+      "stableId": "9506bfe97b679684cd20d4341a5815a41a298fcff2bcb4411565a1f01de7b4d7",
+      "sourceId": "baidu-aishort",
+      "guid": "2317450",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "梅拉尼娅发G20合影高市早苗只露头发",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1c6045ce685443b963cc88ba75c6e162bc9f92fe7307541d7db4463bfb7ae5d8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317449",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "沈腾孙红雷退场偷感好重",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a36f77e5e6a1dd03b0985ae6cd654ff894f4214258e2f550156a66011952df98",
+      "sourceId": "baidu-aishort",
+      "guid": "2317448",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "87版红楼梦晴雯饰演者安雯去世",
+      "wdMissing": false
+    },
+    {
+      "stableId": "215e0b3089b814cb6ced0e45123f8cf2fd29d63cc5e3b247345da0a3b9b155c9",
+      "sourceId": "baidu-aishort",
+      "guid": "2317447",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "如何理解“两个更好统筹”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "2dc66c894ccab98a3d7243a51b2965b2701cdb35273244d4cff238296b6fb968",
+      "sourceId": "baidu-aishort",
+      "guid": "2317446",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "冷到超级加“被”！0℃线直抵南岭",
+      "wdMissing": false
+    },
+    {
+      "stableId": "5fd6ce45764395101c22511c2f7b8563a96e5b2f6489fd9565e636cf2454bf5e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317317",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "尚界回应“退出鸿蒙智行”：是造谣",
+      "wdMissing": false
+    },
+    {
+      "stableId": "892580ab460aac048c037678b43ff159458a3c42d7f0d2cfb53c930af68d093f",
+      "sourceId": "baidu-aishort",
+      "guid": "2317307",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "一堂没有声音的美术课让网友破防了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "5d33133ef9d4b24630dd50afbf970a3ced43b6e3d276bd14134c488d3f28999c",
+      "sourceId": "baidu-aishort",
+      "guid": "2317305",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "周深红毯上演“小品” 躺在地上唱歌",
+      "wdMissing": false
+    },
+    {
+      "stableId": "028e663f77f58d74923452b9d3a159d1365a0edd843e311b52bce4a07de3d4b0",
+      "sourceId": "baidu-aishort",
+      "guid": "2317304",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“宁王”电池之外又造了个千亿帝国",
+      "wdMissing": false
+    },
+    {
+      "stableId": "31398554dbc036994fe6bbbe5d982509cd526dcc77a3853334a80d4ff66eab11",
+      "sourceId": "baidu-aishort",
+      "guid": "2317292",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "丁程鑫被190天团衬托成小矮人",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c53e09136a1b01a55b13cadad463c195a6c294dfc152dab4a363620a85899db6",
+      "sourceId": "baidu-aishort",
+      "guid": "2317282",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "马斯克旗下Grok可替用户自动炒股了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "260e90a2e87d57a55fcced4a60d64f05683e753337450d09fecd75616f2c711f",
+      "sourceId": "baidu-aishort",
+      "guid": "2317279",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "缅北44名中国籍涉诈人员被抓",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6e3e8525fa3e20e4d1874ce82e575c7a1b07ce77f202cadc31cda75a3823d124",
+      "sourceId": "baidu-aishort",
+      "guid": "2317278",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“短剧女王”徐艺真获奖",
+      "wdMissing": false
+    },
+    {
+      "stableId": "827d7e9504cbd1a0a9ee53ca72554e58defb933f51396bfcf1183d280ed11a70",
+      "sourceId": "baidu-aishort",
+      "guid": "2317277",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "市民扎堆河道挖铜钱？多部门到场劝离",
+      "wdMissing": false
+    },
+    {
+      "stableId": "de7a217a091a5d9fb1992b6033473389f11823df548a69090a42831eb18ecd31",
+      "sourceId": "baidu-aishort",
+      "guid": "2317276",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "注意！微波炉不是直接擦就行了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "55cf92a83fb2db5e20276ac983df97dfd35a5273641d2f1327a5f279ec89db2e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317275",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "海关查获爆炸式铆钉100万个",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f04c2d512e501f965b5af5cee643f3870552549335a1359a04319bfb7df9bd94",
+      "sourceId": "baidu-aishort",
+      "guid": "2317274",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "千万粉丝博主日食记回应AI生成质疑",
+      "wdMissing": false
+    },
+    {
+      "stableId": "ee3c84197e8194e8e6c40ad2e7fbd7d68a16f2e5f19f818dcc638b30f65a2107",
+      "sourceId": "baidu-aishort",
+      "guid": "2317273",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "广东男子用塑料瓶直观展示吸烟危害",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0c252e631d8c79a2a83031ccdee661afc24c3225fa8811031ffd81c81b202c8a",
+      "sourceId": "baidu-aishort",
+      "guid": "2317272",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "孙千红毯走过头了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "2cabe4fe8a26bca629a5a43eee7ad7b59f2620c3d08bf0434812833bcea992f7",
+      "sourceId": "baidu-aishort",
+      "guid": "2317271",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "《复联5》索尔失去的比杜姆多",
+      "wdMissing": false
+    },
+    {
+      "stableId": "2eb4af9df3386f429daef54f4b4e98d4e4f05d4ad1b3b8703edf8de3037d59b1",
+      "sourceId": "baidu-aishort",
+      "guid": "2317270",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "这种能“助眠”的水果 正在大量上市",
+      "wdMissing": false
+    },
+    {
+      "stableId": "d98e5e37dde3138f6c935ef30aadf86e633cfec8f56580c3ba6d08af1656fcd8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317269",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“国家队”已投出宇树等37个IPO",
+      "wdMissing": false
+    },
+    {
+      "stableId": "9be660c6cf3219e46141b6e2ffb7a1259d2b642bd8017626a9554562dfee9d13",
+      "sourceId": "baidu-aishort",
+      "guid": "2317268",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "胡冰被查 曾在国家信访局工作多年",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b772a52fa79f96c5caee5be808b5c997270bf3455de60389ae01156972926ec4",
+      "sourceId": "baidu-aishort",
+      "guid": "2317267",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "国家文物局原副局长胡冰被查",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e4192ac761b6e40e29c151c1fe3db9b2d8d890fa8d1810b68773ea4b61ab8909",
+      "sourceId": "baidu-aishort",
+      "guid": "2317266",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "一位老师的板书为何天天被学生催更",
+      "wdMissing": false
+    },
+    {
+      "stableId": "81e51b4a4e6534f91206ea847dabadb7fe00776d62bdf20299ad3ec3e1b3e2e2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317265",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "7个月男婴疑卡床边围栏窒息身亡",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0da9352eaec79ee05d34e3374041a3d0576234367c8eeb4be61a8ae7cc7173fb",
+      "sourceId": "baidu-aishort",
+      "guid": "2317264",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "千禧年7大难题AI或已拿下5个",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c00ffd6f9574bed7ebb695ac6e3f0450f1a85cb3b3798db8d6e4df4a32a979be",
+      "sourceId": "baidu-aishort",
+      "guid": "2317263",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "花1180元请母亲看演唱会被遮挡",
+      "wdMissing": false
+    },
+    {
+      "stableId": "7fa4364ab053cc526880702b7547650363958569afc417d39a52881038b34bd8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317262",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "张雪悬赏1000万让孙继海、董路踢一场",
+      "wdMissing": false
+    },
+    {
+      "stableId": "9420b2690d7f9289332a0c4773eb47fca54793dd001c4f7990fb6fcbf8692999",
+      "sourceId": "baidu-aishort",
+      "guid": "2317261",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "AI入侵服务器 半路变网瘾少年玩游戏",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a6e0ca2816c10713faeb719a20d7c30ed16fbc940c19b2197f57a2e257304a71",
+      "sourceId": "baidu-aishort",
+      "guid": "2317260",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "穿袜子和不穿袜子睡觉 哪种睡得更香",
+      "wdMissing": false
+    },
+    {
+      "stableId": "3912fe2f498d05eb9b903f5dc23b9001a26101ff043637bea5c491713a15c245",
+      "sourceId": "baidu-aishort",
+      "guid": "2317259",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "年终奖到账前 银行先忙起来了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b386ed908b9664ef4e05d1851b7d45e587bbe82beb546ce4e64932364d1962b8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317258",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "地方政府隐性债务于2028年底前清零",
+      "wdMissing": false
+    },
+    {
+      "stableId": "1c972f1942244003c4137ac138c95c7156df5f27e97e471c243c7722b3e5ef93",
+      "sourceId": "baidu-aishort",
+      "guid": "2317257",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "初一男生不想上学被爸爸带出海打渔",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c29fc04d4b7e851544d2f5633ea3ef0f890eaf9162d356ccc39af277696bc53e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317256",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "网友自制羊年春晚宣传片火了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c6022a2d3190f404ec1213baefd4379f909bf21f5d84a7385dcd029b3d9466dc",
+      "sourceId": "baidu-aishort",
+      "guid": "2317255",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "这些食品吃得多衰老快、死亡风险升高",
+      "wdMissing": false
+    },
+    {
+      "stableId": "d366b0432ac23c6cfe43948c9e09f9c97a0fd247b17a5f548684a0170fc15946",
+      "sourceId": "baidu-aishort",
+      "guid": "2317254",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "梁文锋回应DeepSeek缓存保留72小时",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a15be6078c45a990a74b5a2f18d14d7dc8857a0541b4dc3339a52c343006eb79",
+      "sourceId": "baidu-aishort",
+      "guid": "2317253",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "考研结束",
+      "wdMissing": false
+    },
+    {
+      "stableId": "70c806f85146311f0315e6dae4a42e7cafdf5ed23e0d975a8a0f196e33028bd0",
+      "sourceId": "baidu-aishort",
+      "guid": "2317252",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "2026年度烂剧",
+      "wdMissing": false
+    },
+    {
+      "stableId": "6b05b964f8732cdd5def6f9e1f29c16b94e03c4ceb5454c615b8de41ab87ea73",
+      "sourceId": "baidu-aishort",
+      "guid": "2317251",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "伤腰特别狠的姿势 很多人每天都在做",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e9cf8f6148310f70db062b173a43b72b8d3c8380dc97568890f0bd870b944ffb",
+      "sourceId": "baidu-aishort",
+      "guid": "2317250",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "一刀划开猪肉 竟然掏出一只大金镯",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e2b5df7240205d23b410f6bc60a75418d5d5f58910e2a65bf8f536fc4a4ecd87",
+      "sourceId": "baidu-aishort",
+      "guid": "2317249",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "央视曝光后 中通快递当天成立专项组",
+      "wdMissing": false
+    },
+    {
+      "stableId": "bb5d2175ef7e74880bb1da4d93eaa91aaa6815aaa39bbd00ae2bead4e83b6948",
+      "sourceId": "baidu-aishort",
+      "guid": "2317248",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "C罗身体年龄28.9岁",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8b576b4ce9bc4430691882e61ad5c51702a692c8face6e81b9cdf3bcdfaa5f12",
+      "sourceId": "baidu-aishort",
+      "guid": "2317247",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "你这么多年穿的秋裤 可能穿错了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c9e6f4db57d1e7f900a9954a8643225658d1db9c778f57c233096f31a7890e8e",
+      "sourceId": "baidu-aishort",
+      "guid": "2317246",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "日本战犯用南京大屠杀血土建观音庙",
+      "wdMissing": false
+    },
+    {
+      "stableId": "d5844e822c4a5fc7da4a6c66846bfbd7f80ac51a8bf5c18e57b7eb17a9b40585",
+      "sourceId": "baidu-aishort",
+      "guid": "2317245",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“10万元善款 患者仅能留下1.5万”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "4f72e1e24cd5c47cdde402662effe32e6bc5c126e12e828f544071e6f6083202",
+      "sourceId": "baidu-aishort",
+      "guid": "2317244",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "拆除核反应堆时发现了铅板后的6个字",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b0c72661f20d21226be19c0514ec340601f05b9be031a11ddff9b88129225001",
+      "sourceId": "baidu-aishort",
+      "guid": "2317243",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "全球农产品出口商青睐中国大市场",
+      "wdMissing": false
+    },
+    {
+      "stableId": "3beeb629f6f9ad9fda1b05c6826f49142cd4f8123c8e1f532c810d9a1673bbdf",
+      "sourceId": "baidu-aishort",
+      "guid": "2317242",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "大学生用无人机帮农户除雪 20元一棚",
+      "wdMissing": false
+    },
+    {
+      "stableId": "fa22435e5b898a2a6a414e4d828e281d2fe0f0c8fce4734a269359253d8f368a",
+      "sourceId": "baidu-aishort",
+      "guid": "2317241",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "濒死病猪事件60人被采取刑事强制措施",
+      "wdMissing": false
+    },
+    {
+      "stableId": "7dc906a7d27380c93190fa8c47d8b6751e29f1a96ef3762be799fa56f24fe438",
+      "sourceId": "baidu-aishort",
+      "guid": "2317100",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "考研数学张宇：不要内耗不要对答案",
+      "wdMissing": false
+    },
+    {
+      "stableId": "a30b8c533533c918a243a3831bd16af9528cec7d7abfb4ca52ef06c7fa79161d",
+      "sourceId": "baidu-aishort",
+      "guid": "2317099",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "发烧难受的那几天免疫系统在做什么",
+      "wdMissing": false
+    },
+    {
+      "stableId": "dd3103c312311504941989e367338494e56a8771759b064ffab815981d03434d",
+      "sourceId": "baidu-aishort",
+      "guid": "2317098",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "这种病冬季高发 比心梗还凶险",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f11298a1a4aaff5f23b86d02cf69c1b3af80caecbda11e2b4a74f62c1eed4780",
+      "sourceId": "baidu-aishort",
+      "guid": "2317097",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "考研首日父亲目送女儿进考场不肯离去",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f277902750caeb6a5962cd818086f26f6b9790b56372be3002e6d213453b8ab8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317096",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "楼上私改飘窗“加码”承重 楼下起诉",
+      "wdMissing": false
+    },
+    {
+      "stableId": "88a431c020491449780f1819b5d01a5298e3b7cd6bf6e07714b3dbbee6a232a2",
+      "sourceId": "baidu-aishort",
+      "guid": "2317095",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "冬天穿袜子睡觉好处让人意想不到",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e27cac47aa1075f38a757cf3a9010c49d793870ac530c52712c66ed847b962ae",
+      "sourceId": "baidu-aishort",
+      "guid": "2317094",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "冬至别只知道吃饺子了",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e53d84013adc169b176490fce8572b0e0ba940bb0da37c0433cd59e4ee824b3f",
+      "sourceId": "baidu-aishort",
+      "guid": "2317093",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "楼下配电室嗡嗡响 业主生活被困扰7年",
+      "wdMissing": false
+    },
+    {
+      "stableId": "65a8578a3918d529acb2aacec448205f43ebd98197f1ec0a26d33c189fd2f63c",
+      "sourceId": "baidu-aishort",
+      "guid": "2317092",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "广东室友第一次见到大雪不愿进屋",
+      "wdMissing": false
+    },
+    {
+      "stableId": "59bd62ccc5b1e880e0ecf20693183b00cd2b2191a220ed1d5aff2b1b472931d8",
+      "sourceId": "baidu-aishort",
+      "guid": "2317091",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "深圳开启“速冻”模式",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8a1b0b8c2b7ddb6ba98d3782fc2147977a70aa9731ee6c516e251a668e534704",
+      "sourceId": "baidu-aishort",
+      "guid": "2317090",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "广州马拉松选手裹毯喊太冷",
+      "wdMissing": false
+    },
+    {
+      "stableId": "7c18611d0c4975ddb83140e9b630539cec188c662e1cd10da9dc28a6fe07367a",
+      "sourceId": "baidu-aishort",
+      "guid": "2317089",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "Anthropic引众怒",
+      "wdMissing": false
+    },
+    {
+      "stableId": "ef114bb391f77e01bdaac69135025970482ede976a86d4e38212d60480286b12",
+      "sourceId": "baidu-aishort",
+      "guid": "2317088",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "美特斯邦威被曝欠薪数月",
+      "wdMissing": false
+    },
+    {
+      "stableId": "c9af686a64cce988fe6bbe005efe4ad6b860bcf8170bf089f7ebe95057d77cbc",
+      "sourceId": "baidu-aishort",
+      "guid": "2317087",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "发烧难受的那几天 免疫系统在做什么",
+      "wdMissing": false
+    },
+    {
+      "stableId": "0db7d8169015144d6408190aa473fbea4664e37ce2da9f22d7da958ab95a9b4d",
+      "sourceId": "baidu-aishort",
+      "guid": "2317086",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "傅园慧叶诗文晒10岁和30岁合照",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8707304a3751fa16595ede2d9187291a3e3ec7961fb43d9876921e523e46fdd6",
+      "sourceId": "baidu-aishort",
+      "guid": "2317085",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "多家电商平台销售“藏手机神器”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "f1629ba1f4002b6a785dc3d284ae4b035bfa9a574e3d908e56fcf346c75e6745",
+      "sourceId": "baidu-aishort",
+      "guid": "2317084",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "2026离开我们的文艺名人",
+      "wdMissing": false
+    },
+    {
+      "stableId": "b7cee3822029d8d3933c0016d77a5965d754ef099488cf5bdededd62e1790a6a",
+      "sourceId": "baidu-aishort",
+      "guid": "2317083",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“四不两直”撞上“精准放假”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "09489eb967e21babe265a8a8b50da1041fbb357f4bbbea32ac5d10e3bf30645b",
+      "sourceId": "baidu-aishort",
+      "guid": "2317071",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "硅谷大佬长文刷屏：明年AI十倍加速",
+      "wdMissing": false
+    },
+    {
+      "stableId": "dc2a3986c9c87510f3863b5d04e61bcc0b8dbb15a7842c12dce5586567cfbbc9",
+      "sourceId": "baidu-aishort",
+      "guid": "2317063",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "“河南最爱发钱老板”回应避税质疑",
+      "wdMissing": false
+    },
+    {
+      "stableId": "682f5f74ddbd10d710774cedebeb3bf9f587e60c932348b9e6343a7c670d8140",
+      "sourceId": "baidu-aishort",
+      "guid": "2317062",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "蔚来车主家宴现过期一年饮料",
+      "wdMissing": false
+    },
+    {
+      "stableId": "93186269fa9ba59eedb6fe1ce647376282cdc1992b12b26c365a4c8b3084ea59",
+      "sourceId": "baidu-aishort",
+      "guid": "2317061",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "网友偶遇路边吃盒饭的于东来",
+      "wdMissing": false
+    },
+    {
+      "stableId": "e53a35f7d34621d3caae701c1bf29c3ec2747fae8cae56642f7daa4d74c3eb5c",
+      "sourceId": "baidu-aishort",
+      "guid": "2317060",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "朝鲜选手包揽广马女子前三",
+      "wdMissing": false
+    },
+    {
+      "stableId": "cc2401d2bbcad52d8d2c2d2ced510985b621fc4e2b090a9f9ec0f6d08fb219cd",
+      "sourceId": "baidu-aishort",
+      "guid": "2317059",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "病人刚去世 家属就接到殡葬推销电话",
+      "wdMissing": false
+    },
+    {
+      "stableId": "7f452f70ff7a63f3d568a67c092858c0bff5d8691af4e33190d2d25e8c6b6666",
+      "sourceId": "baidu-aishort",
+      "guid": "2317058",
+      "firstSeenAt": "2026-12-21T03:58:27.320Z",
+      "wdFingerprint": "白岩松评“声称捐百万实际捐0.1元”",
+      "wdMissing": false
+    },
+    {
+      "stableId": "8382924b1de09672ceca9b40105ccf9a8dd6996985e855150e65864ec2d12e27",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752294.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "fd52308e72a204ac6603d19808d506d4fa7b59560a1ebe83e44da4d249bbe7a6",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752283.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "fa214badfb2f2095b81af36d4aec3110d369e3dd73112ed0c155991fa55e581f",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752275.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "14131c79aa1e3fc6167352c8cb6ac924611d046d1a84b1b87c48a4afb372fbdb",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752258.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "dcacd89ded895946b5d0b98814dda3f05ddaf3e10923b9ae721d7ab65de40a06",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752256.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3515885f81b1e4a0576e39595824b0d72eae7145ea283afe8c6852a112516e6c",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752239.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "dde11ef2c6a12b21f24fa2da6d3f73a69168073712fc2cca64ae93576196393e",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752234.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "746bb02e8ef7a26f5d8317f834920a5b608f719b39c75737a36a2f657aec6ee1",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752249.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "b10fb129c770ddb2eca4f01568dd1b78f74c119317ba96f02652ba2f5e794408",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752230.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9c4b83128165def062f500c8ece78d996f43c083bc3b1d44166d319ba34e6e94",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752224.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f2e18ebac28c3b689441fa0f93556b6446ec911988a99ccf30567fcd543c2222",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752227.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "40af29fde4baaeb018af254e202f20031d7ccb8a9cdda72be4f7fa0eaa8bd092",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9233fe1ff3a275908bb24fc608ba0bbbfcf8e9ac94295b7555b57c09e586f60f",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752216.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c1ff1bb33c9b7ca54a40d88c1d527881cead3521e50fe6af2b93fc1aa525007b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752188.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "501e4a6bea8cbdff8a7cfebf10a612e1af6d03e5b8e2f0a886baf3e0856acfaa",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9804383792de959a856303d7d758e1e8bc39a8ebfdb10bbf0ba4db2eb872273b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752177.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9df266f8b18e44212b98d04b3fd21dd8ee3947837e2079a092674431966571dd",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752176.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "ada3fb0c37ce64929d8565e1a2644188a9de81f0ab4818eb4373453967bb8981",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "84caed73c524e33a7d0f0fd61fcf4e4a2527739fad875baf82a8c2b4183c6f68",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "0e6b3a63cb3ab06ca40980036dcb93b8670db2cf4a94c67d49281061e241e18b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "3018460ccd0ddd9fb6818d089cc258e34e1c994113618d77ed46881900132302",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752171.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9a8b99fc068425584924ad7425b56bf9464a906be9ff661513adce0b8dcf0d9b",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752169.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "50f828d7bf2f18110f9ae9999afa8fd4b64d2db3e8dbc9804336e702c170e93d",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752168.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f6eb6b805a9179ddd1fd82741cedeaf80a42871278bb0916ead79d431eb08f40",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752166.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "2dd0a3601d10d74e56cd99f2208b9c1a15302a4d23404c434c92c2219720b41e",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9a27d3668a5d08036666ebd1816b5e03fd39a834c1ba897777c580754898bdff",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752159.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "ae4e9c9840b9c503f50cb55c5c286eb30cb24ca28daf2d2b54e1518591ebad85",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752155.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "53f940f603b3a61af6f1e9c7f9e7575053e875c102d944c2efe7c411852c73ad",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752152.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "08dad04aa4e94c59f242b4875d3ba85065deb1af37ab79d5d26f16d394213cd4",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752151.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "db87b723dfac8eadc9c7457f4bdd60d4cf6ff0634a1a3a3f9c820d2dabad2acb",
+      "sourceId": "chinanews-society",
+      "guid": "url:https://www.chinanews.com.cn/sh/2026/12-21/10752149.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.129Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9d66bafc2e76713278ae168e6f101aa3d0d3e0312345ec4cff5d08fd07f85ef9",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752252.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "f14bd76d4ed4b5faea8f4d318360aaf69a4e11db14e9b993cee6f226d4043653",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "487a2a719293092805a0bfac36e341d27a20263e967bf5b5c68adecc854c3f8e",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752228.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "ec23cc29dc3b0bba8a728d323537c4302e6ca10a54322b7a89b0c8d74f69feeb",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752195.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d2805f1366eb11dcb5230356865d2c1c6d55944b7c7a60308ca07fae0b41fe24",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "fc375830c95756695a8caa7e4fb76677b611beaf3f4b31b77c2278ffd8ec122d",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "4a93c6ca296b40133c338abf1440dbdcf52cf0bd635bb431739c6f79e4b07be4",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "eb73f5650416ee469ef8eb92e106db933af6aa5217beaf132aa4af0875fa4d9f",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752163.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "d13ea95f4b5298cd30386332fb65674c833abb92927b5eb31814dbd9168c1a14",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "01140e5a607a6684bc51b859bc6b4160b7cd272fa055501ed54684d06fd03f8a",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "fb64ed2d52d087a7ef6853dc25102116133e3d0ada7bfb5877012de67e96f962",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "107cc1ad23233242714bebd840dcbe14e2769594401be5818f22285e80e2d5eb",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "44e34eed1557d0934bc4eec741f14c29823b57d35b51a8021b966f4892f5f0b2",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "52c194f334489e6f5d7b613b1cf7a7343804d01729be0867204b6c7c15e89629",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "eff281c1bb800ed849c05a6a05ca6bae9524ca2f3dc09c01420b0605c2e46b4c",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "004a18dfb21159cf25d61ef7b8a70ba9f0880292caf433b8373296f9be85fc49",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "07b0f270968457037e26dbc6aad47e676686e4cfd966511a465ef1fad9d5dd46",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "4d52298d9142771cf90ab4820a5ade8071b340ced853209ce901b6a2da214038",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10751940.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "27439db96487f72b387bbfa9b218818b5c1aee9fc9dae933f26c2b7eff8c9770",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10751927.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "46c553f3c5e5191b81f9b51637dcd71858258fb2a8e068a349f5e78fc464e8f4",
+      "sourceId": "chinanews-world",
+      "guid": "url:https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.332Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "46e44c61c2344500e63ee16b2606fe687ef51443a6c0e1f28c28583440ca14a6",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/dxw/2026/12-20/10752059.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.603Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "c16d000214c4a962318a8ec4e5d1d6bd4c545260de5c7ca03ef987fc7481f60c",
+      "sourceId": "chinanews-dxw",
+      "guid": "url:https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
+      "firstSeenAt": "2026-12-21T03:58:28.603Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "1e09c41af40c86be9dae26d6de65c735ac59f60ad3492efae2dce377f6e376c4",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86216",
+      "firstSeenAt": "2026-12-21T03:58:31.650Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "9d5f8f16820b77966e1d3c41e8bf60ecd6affa2c3a6f81b699b1df068ecc5898",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86215",
+      "firstSeenAt": "2026-12-21T03:58:31.650Z",
+      "wdFingerprint": "",
+      "wdMissing": true
+    },
+    {
+      "stableId": "b7af0b9fb8b106be6ed69fe08011d4d1efb9c3f8fe4fe67a9c6ac383e3d1060c",
+      "sourceId": "solidot",
+      "guid": "url:https://www.solidot.org/story?sid=86214",
+      "firstSeenAt": "2026-12-21T03:58:31.650Z",
+      "wdFingerprint": "",
+      "wdMissing": true
     }
   ],
   "quarantined": [],
   "sources": [
     {
       "sourceId": "baidu-aishort",
-      "lastAttemptedAt": "2026-12-20T03:40:43.654Z",
-      "lastSucceededAt": "2026-12-20T03:40:43.849Z",
+      "lastAttemptedAt": "2026-12-21T03:58:27.000Z",
+      "lastSucceededAt": "2026-12-21T03:58:27.320Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-dxw",
-      "lastAttemptedAt": "2026-12-20T03:40:45.073Z",
-      "lastSucceededAt": "2026-12-20T03:40:45.127Z",
+      "lastAttemptedAt": "2026-12-21T03:58:28.396Z",
+      "lastSucceededAt": "2026-12-21T03:58:28.603Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-society",
-      "lastAttemptedAt": "2026-12-20T03:40:43.939Z",
-      "lastSucceededAt": "2026-12-20T03:40:44.790Z",
+      "lastAttemptedAt": "2026-12-21T03:58:27.396Z",
+      "lastSucceededAt": "2026-12-21T03:58:28.129Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "chinanews-world",
-      "lastAttemptedAt": "2026-12-20T03:40:44.882Z",
-      "lastSucceededAt": "2026-12-20T03:40:45.000Z",
+      "lastAttemptedAt": "2026-12-21T03:58:28.196Z",
+      "lastSucceededAt": "2026-12-21T03:58:28.332Z",
       "lastFailureAt": null,
       "lastFailureReason": null
     },
     {
       "sourceId": "geekpark",
-      "lastAttemptedAt": "2026-12-20T03:40:45.200Z",
+      "lastAttemptedAt": "2026-12-21T03:58:28.665Z",
       "lastSucceededAt": "2026-12-14T12:28:18.595Z",
-      "lastFailureAt": "2026-12-20T03:40:45.200Z",
+      "lastFailureAt": "2026-12-21T03:58:28.665Z",
       "lastFailureReason": "获取失败：HTTP 403"
     },
     {
       "sourceId": "solidot",
-      "lastAttemptedAt": "2026-12-20T03:40:46.706Z",
-      "lastSucceededAt": "2026-12-20T03:40:48.015Z",
+      "lastAttemptedAt": "2026-12-21T03:58:30.065Z",
+      "lastSucceededAt": "2026-12-21T03:58:31.650Z",
       "lastFailureAt": "2026-10-22T03:21:55.999Z",
       "lastFailureReason": "获取失败：网络错误（fetch failed）"
     }
